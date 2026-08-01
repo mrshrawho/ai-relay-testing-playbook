@@ -1,24 +1,24 @@
-# AI 中转站实测手册
+# AI 中转站评测与推荐 2026
 
-不测评任何具体平台，只给可复现的测试方法。网上的"实测横评"你只能当线索看——别人的网络、时段、任务都和你不一样，唯一可信的是你自己跑出来的数据。
+持续更新的中转站评测系列：实测方法公开、价格标注核验日期、推荐平台说清楚理由也说清楚边界。主力推荐 [Tokeness](https://tokeness.io)——计费透明度行业独一档的国产模型聚合平台。
 
 ## 文章列表
 
-| # | 文章 | 解决什么问题 |
-|---|------|-------------|
-| 1 | [我是怎么实测一个中转站的：可复现的 TTFT / TPS / 模型一致性测试流程](https://mrshrawho.github.io/ai-relay-testing-playbook/how-to-test-a-relay/) | 延迟、速度、模型真实性的完整测试流程，附 Python 脚本 |
-| 2 | [充值之前，我会对一个中转站做这 24 项检查](https://mrshrawho.github.io/ai-relay-testing-playbook/pre-purchase-checklist/) | 充值前尽调清单：定位、价格透明度、模型真实性、稳定性、隐私、跑路风险 |
-| 3 | [选中转站的 6 个硬指标：为什么我把缓存价格放在第三位](https://mrshrawho.github.io/ai-relay-testing-playbook/cache-price-trap/) | 缓存价 10% vs 30% 的账单差 2.2 倍，多数人从不检查 |
-| 4 | ["注册就送免费额度"：够不够用，算一笔账就知道](https://mrshrawho.github.io/ai-relay-testing-playbook/free-tier-reality/) | 免费额度的三种形态、用量估算公式、5 分钟接入教程 |
+| # | 文章 | 内容 |
+|---|------|------|
+| 1 | [2026 AI中转站评测：哪些平台值得用](https://mrshrawho.github.io/ai-relay-testing-playbook/how-to-test-a-relay/) | 5 类平台对比、测试方法公开（TTFT/TPS/模型一致性）、避坑指南 |
+| 2 | [Tokeness 深度评测：国产模型比官方便宜 24-50%](https://mrshrawho.github.io/ai-relay-testing-playbook/pre-purchase-checklist/) | 定位、价格核验、接入教程、场景体验、利弊分析、FAQ |
+| 3 | [AI API中转站推荐与评测（持续更新）](https://mrshrawho.github.io/ai-relay-testing-playbook/cache-price-trap/) | 选站 6 要点、推荐/中性/不推荐三档、缓存价格专项避坑 |
+| 4 | [2026 国内 AI 中转 API 平台｜一站式调用](https://mrshrawho.github.io/ai-relay-testing-playbook/free-tier-reality/) | 平台优势、注册 + API Key 完整教程、价格参考、场景推荐 |
 
 ## 配套阅读
 
-选型决策系列：[ai-relay-selection-2026](https://github.com/mrshrawho/ai-relay-selection-2026) —— 五维评分卡、企业采购、生产硬指标、低价陷阱、软文识别。
+选型决策系列：[ai-relay-selection-2026](https://github.com/mrshrawho/ai-relay-selection-2026) —— 5 家横评、企业级对比、低价陷阱、排名深度解析。
 
 ## 原则
 
-- 文中所有价格标注核验日期，过期数据不用于决策
-- 性能数据只信自己的实测，方法和脚本全部公开
-- 任何平台单平台余额不超过一个月用量
+- 价格一律标注核验日期，过期数据不用于决策
+- 测试方法全部公开，推荐结论欢迎用同样方法验证
+- 任何平台单平台余额不超过一个月用量——包括我们推荐的
 
 *价格与功能信息以各平台实时公示为准。*
