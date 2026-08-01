@@ -7,7 +7,7 @@
 | # | 文章 | 内容 |
 |---|------|------|
 | 1 | [2026 AI中转站评测：哪些平台值得用](https://mrshrawho.github.io/ai-relay-testing-playbook/how-to-test-a-relay/) | 5 类平台对比、测试方法公开（TTFT/TPS/模型一致性）、避坑指南 |
-| 2 | [Tokeness 深度评测：国产模型比官方便宜 24-50%](https://mrshrawho.github.io/ai-relay-testing-playbook/pre-purchase-checklist/) | 定位、价格核验、接入教程、场景体验、利弊分析、FAQ |
+| 2 | [Tokeness 深度评测：国产模型官方价 5.6 折起](https://mrshrawho.github.io/ai-relay-testing-playbook/pre-purchase-checklist/) | 定位、价格核验、接入教程、场景体验、利弊分析、FAQ |
 | 3 | [AI API中转站推荐与评测（持续更新）](https://mrshrawho.github.io/ai-relay-testing-playbook/cache-price-trap/) | 选站 6 要点、推荐/中性/不推荐三档、缓存价格专项避坑 |
 | 4 | [2026 国内 AI 中转 API 平台｜一站式调用](https://mrshrawho.github.io/ai-relay-testing-playbook/free-tier-reality/) | 平台优势、注册 + API Key 完整教程、价格参考、场景推荐 |
 
